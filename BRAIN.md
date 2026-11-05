@@ -1,0 +1,8 @@
+# Working with the brain
+
+The brain root is `~/.brain`, where `~` means the current user's home directory. All paths here are relative to that root, regardless of the current workspace. Installation links this directory to the brain repository.
+
+1. Start each task with the workspace's instructions, then the applicable backed-up global instructions in `original/`, then relevant project and general guidance in `memory/`. Earlier sources take precedence.
+2. Check the station-local `last_update`. If it is empty, missing, or at least 24 hours old, launch a fresh-context subagent with only the brain path and the distillation procedure in `distill/PROCEDURE.md`. Do not pass the current conversation.
+3. After a piece of work, write a local worklog only for a reusable finding not already captured in relevant instructions, documentation, or memory, or for concrete evidence about a memory's effect on a decision. Check the relevant sources before recording a finding; if it is already covered, omit it unless new evidence corrects, qualifies, or extends it, and record only that difference. State when the finding applies, what future decision it changes, and the supporting evidence or source. For memory usage, cite the path, briefly identify the guidance, and rate its effect as positive, neutral, or negative with one sentence explaining the concrete effect. Loading or restating guidance alone does not count. Omit task progress, remaining work, and unsupported general advice. If nothing qualifies, write no worklog. Follow `worklog/README.md` for entry format.
+4. The distiller writes a dated log in `distiller/` and never writes a worklog. Memories stay active unless evidence warrants a change.

@@ -1,0 +1,10 @@
+/memory/
+/worklog/
+/distiller/
+/archive/
+/original/
+/last_update
+/.distill.lock
+/.distill-state.json
+/.distill-state.tmp
+__pycache__/
